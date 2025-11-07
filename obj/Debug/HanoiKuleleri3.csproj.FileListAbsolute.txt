@@ -1,0 +1,11 @@
+C:\Users\Sena\Desktop\İleri Programlama\HanoiKuleleri3\HanoiKuleleri3\bin\Debug\HanoiKuleleri3.exe.config
+C:\Users\Sena\Desktop\İleri Programlama\HanoiKuleleri3\HanoiKuleleri3\bin\Debug\HanoiKuleleri3.exe
+C:\Users\Sena\Desktop\İleri Programlama\HanoiKuleleri3\HanoiKuleleri3\bin\Debug\HanoiKuleleri3.pdb
+C:\Users\Sena\Desktop\İleri Programlama\HanoiKuleleri3\HanoiKuleleri3\obj\Debug\HanoiKuleleri3.csproj.AssemblyReference.cache
+C:\Users\Sena\Desktop\İleri Programlama\HanoiKuleleri3\HanoiKuleleri3\obj\Debug\HanoiKuleleri3.Form1.resources
+C:\Users\Sena\Desktop\İleri Programlama\HanoiKuleleri3\HanoiKuleleri3\obj\Debug\HanoiKuleleri3.Properties.Resources.resources
+C:\Users\Sena\Desktop\İleri Programlama\HanoiKuleleri3\HanoiKuleleri3\obj\Debug\HanoiKuleleri3.csproj.GenerateResource.cache
+C:\Users\Sena\Desktop\İleri Programlama\HanoiKuleleri3\HanoiKuleleri3\obj\Debug\HanoiKuleleri3.csproj.CoreCompileInputs.cache
+C:\Users\Sena\Desktop\İleri Programlama\HanoiKuleleri3\HanoiKuleleri3\obj\Debug\HanoiKuleleri3.exe
+C:\Users\Sena\Desktop\İleri Programlama\HanoiKuleleri3\HanoiKuleleri3\obj\Debug\HanoiKuleleri3.pdb
+C:\Users\Sena\Desktop\İleri Programlama\HanoiKuleleri3\HanoiKuleleri3\obj\Debug\HanoiKuleleri3.exe.config
